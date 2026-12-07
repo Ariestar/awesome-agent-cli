@@ -320,7 +320,7 @@ def main() -> None:
         ]
     )
 
-    README.write_text("\n".join(lines), encoding="utf-8")
+    README.write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
