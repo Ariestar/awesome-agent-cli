@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 460](https://img.shields.io/badge/tools-460-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Update README](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Update README](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **460** |
+| Tool cards | **469** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
-| GitHub-backed tools | **379** with live star badges |
-| Risk distribution | Low: **95** · Medium: **221** · High: **144** |
+| GitHub-backed tools | **387** with live star badges |
+| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
 
 ## Quick use
 
@@ -110,21 +110,21 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 
 | Category | Total | Low | Medium | High | Posture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [`agent`](#agent) | 106 | 12 | 28 | 66 | control plane |
-| [`agent-context`](#agent-context) | 26 | 18 | 2 | 6 | control plane |
-| [`api`](#api) | 13 | 3 | 9 | 1 | control plane |
+| [`agent`](#agent) | 108 | 12 | 29 | 67 | control plane |
+| [`agent-context`](#agent-context) | 27 | 18 | 3 | 6 | control plane |
+| [`api`](#api) | 14 | 3 | 9 | 2 | control plane |
 | [`archive`](#archive) | 4 | 0 | 4 | 0 | operator surface |
 | [`automation`](#automation) | 33 | 4 | 16 | 13 | control plane |
 | [`benchmark`](#benchmark) | 2 | 0 | 1 | 1 | control plane |
 | [`browser-test`](#browser-test) | 2 | 0 | 1 | 1 | control plane |
 | [`build`](#build) | 33 | 1 | 28 | 4 | control plane |
 | [`ci`](#ci) | 3 | 1 | 1 | 1 | control plane |
-| [`cloud`](#cloud) | 12 | 0 | 1 | 11 | control plane |
+| [`cloud`](#cloud) | 14 | 0 | 2 | 12 | control plane |
 | [`compiler`](#compiler) | 2 | 0 | 2 | 0 | operator surface |
 | [`container`](#container) | 11 | 3 | 3 | 5 | control plane |
 | [`data`](#data) | 3 | 0 | 2 | 1 | control plane |
-| [`database`](#database) | 21 | 4 | 10 | 7 | control plane |
-| [`debug`](#debug) | 17 | 4 | 9 | 4 | control plane |
+| [`database`](#database) | 22 | 4 | 10 | 8 | control plane |
+| [`debug`](#debug) | 18 | 4 | 9 | 5 | control plane |
 | [`deploy`](#deploy) | 10 | 0 | 1 | 9 | control plane |
 | [`device`](#device) | 2 | 0 | 0 | 2 | control plane |
 | [`docs`](#docs) | 24 | 15 | 7 | 2 | control plane |
@@ -136,21 +136,21 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`infra`](#infra) | 15 | 2 | 5 | 8 | control plane |
 | [`kubernetes`](#kubernetes) | 12 | 0 | 3 | 9 | control plane |
 | [`lint`](#lint) | 21 | 10 | 11 | 0 | operator surface |
-| [`mcp`](#mcp) | 14 | 2 | 5 | 7 | control plane |
+| [`mcp`](#mcp) | 18 | 2 | 6 | 10 | control plane |
 | [`metrics`](#metrics) | 10 | 5 | 5 | 0 | operator surface |
 | [`mobile`](#mobile) | 11 | 0 | 5 | 6 | control plane |
-| [`network`](#network) | 24 | 1 | 15 | 8 | control plane |
+| [`network`](#network) | 25 | 1 | 15 | 9 | control plane |
 | [`package-manager`](#package-manager) | 42 | 5 | 26 | 11 | control plane |
 | [`runtime`](#runtime) | 31 | 4 | 24 | 3 | control plane |
-| [`search`](#search) | 16 | 10 | 5 | 1 | control plane |
+| [`search`](#search) | 18 | 10 | 7 | 1 | control plane |
 | [`secrets`](#secrets) | 2 | 0 | 0 | 2 | control plane |
-| [`security`](#security) | 32 | 13 | 12 | 7 | control plane |
+| [`security`](#security) | 34 | 13 | 13 | 8 | control plane |
 | [`shell`](#shell) | 28 | 2 | 16 | 10 | control plane |
 | [`signing`](#signing) | 1 | 0 | 0 | 1 | control plane |
 | [`simulator`](#simulator) | 2 | 0 | 1 | 1 | control plane |
 | [`system`](#system) | 3 | 2 | 0 | 1 | control plane |
 | [`terminal`](#terminal) | 11 | 2 | 8 | 1 | control plane |
-| [`test`](#test) | 43 | 7 | 32 | 4 | control plane |
+| [`test`](#test) | 44 | 7 | 32 | 5 | control plane |
 | [`text`](#text) | 13 | 7 | 5 | 1 | control plane |
 | [`toolchain`](#toolchain) | 5 | 0 | 4 | 1 | control plane |
 | [`type-checker`](#type-checker) | 3 | 2 | 1 | 0 | operator surface |
@@ -163,12 +163,12 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 <details open>
 <summary><strong>Popular categories</strong></summary>
 
-- [`agent`](#agent) — 106 tools
-- [`test`](#test) — 43 tools
+- [`agent`](#agent) — 108 tools
+- [`test`](#test) — 44 tools
 - [`package-manager`](#package-manager) — 42 tools
+- [`security`](#security) — 34 tools
 - [`automation`](#automation) — 33 tools
 - [`build`](#build) — 33 tools
-- [`security`](#security) — 32 tools
 - [`runtime`](#runtime) — 31 tools
 - [`environment`](#environment) — 29 tools
 
@@ -310,6 +310,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `molt` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/solvyxtech/molt?style=social)](https://github.com/solvyxtech/molt)
 - [morph](https://morph.so/docs) — CLI for Morph Cloud isolated agent execution environments.  \
   `morph` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `environment`
+- [nexscope](https://www.nexscope.ai/blog/introducing-nexscope-cli-ecommerce-tools-and-product-reports-in-your-terminal) — Ecommerce tool discovery, bounded MCP API calls, and offline product comparison reports.  \
+  `nexscope` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `mcp`, `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/nexscope-ai/nexscope-cli?style=social)](https://github.com/nexscope-ai/nexscope-cli)
 - [ollama](https://github.com/ollama/ollama#readme) — Local LLM runner CLI supporting tool calling, custom Modelfiles, and fast inference.  \
   `ollama` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/ollama/ollama?style=social)](https://github.com/ollama/ollama)
 - [omni-parser](https://github.com/microsoft/OmniParser#readme) — Microsoft visual recognition CLI converting UI screenshots into structured agent action spaces.  \
@@ -386,6 +388,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `wave` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/wavetermdev/waveterm?style=social)](https://github.com/wavetermdev/waveterm)
 - [yylo](https://github.com/yylo-dev/yylo#readme) — Command-line orchestrator for AI coding agents with typed task, evidence, and merge flows.  \
   `yylo` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `automation` · [![GitHub Repo stars](https://img.shields.io/github/stars/yylo-dev/yylo?style=social)](https://github.com/yylo-dev/yylo)
+- [yylo-benchmark](https://github.com/yylo-dev/yylo-benchmark#readme) — Thin trusted-host experiment runner for historical Ledger tasks, supplied coding prompts, and workflows.  \
+  `yylo-benchmark` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/yylo-dev/yylo-benchmark?style=social)](https://github.com/yylo-dev/yylo-benchmark)
 - [zep](https://help.getzep.com) — Long-term memory store and graph database CLI for AI agent sessions.  \
   `zep` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `database` · [![GitHub Repo stars](https://img.shields.io/github/stars/getzep/zep?style=social)](https://github.com/getzep/zep)
 
@@ -415,6 +419,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `hc` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp`, `data` · [![GitHub Repo stars](https://img.shields.io/github/stars/louis030195/hyperconsciousness?style=social)](https://github.com/louis030195/hyperconsciousness)
 - [jina-reader](https://jina.ai/reader/) — Reading and converting any URL into clean LLM-ready markdown via CLI.  \
   `jina` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/jina-ai/reader?style=social)](https://github.com/jina-ai/reader)
+- [keenable](https://docs.keenable.ai/cli) — Search the web and fetch pages as clean markdown from the terminal, with YAML or JSON output for agents.  \
+  `keenable` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/keenableai/keenable-cli?style=social)](https://github.com/keenableai/keenable-cli)
 - [magic-pdf](https://mineru.net) — MinerU document extractor CLI converting dense and scanned PDFs to markdown for LLMs.  \
   `magic-pdf` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/opendatalab/MinerU?style=social)](https://github.com/opendatalab/MinerU)
 - [marker](https://github.com/VikParuchuri/marker#readme) — Fast and accurate PDF to Markdown conversion CLI with math and table formatting.  \
@@ -462,6 +468,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `openapi-generator-cli` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `build` · [![GitHub Repo stars](https://img.shields.io/github/stars/OpenAPITools/openapi-generator-cli?style=social)](https://github.com/OpenAPITools/openapi-generator-cli)
 - [prism](https://stoplight.io/open-source/prism) — HTTP mock server CLI generating realistic mock responses from OpenAPI specifications.  \
   `prism` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `test` · [![GitHub Repo stars](https://img.shields.io/github/stars/stoplightio/prism?style=social)](https://github.com/stoplightio/prism)
+- [privy-cli](https://privy-cli.awesamarth.dev/) — Unofficial CLI for managing Privy accounts and apps (login methods, users, wallets, policies, webhooks) with JSON output.  \
+  `privy` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `api` · [![GitHub Repo stars](https://img.shields.io/github/stars/awesamarth/privy-cli?style=social)](https://github.com/awesamarth/privy-cli)
 - [redocly](https://redocly.com/docs/cli/) — All-in-one CLI for managing, linting, bundling, and rendering OpenAPI definitions.  \
   `redocly` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/Redocly/redocly-cli?style=social)](https://github.com/Redocly/redocly-cli)
 - [schemathesis](https://schemathesis.readthedocs.io) — Property-based API testing tool CLI generating test cases directly from OpenAPI schemas.  \
@@ -655,6 +663,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `browserbase` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `cloud`
 - [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) — Cloudflare Tunnel client exposing local servers securely without public IP addresses.  \
   `cloudflared` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `cloud` · [![GitHub Repo stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social)](https://github.com/cloudflare/cloudflared)
+- [cloudpin](https://github.com/paureis/cloudpin#readme) — Pins cloud accounts (Azure, AWS, GCP, Vercel, GitHub, Kubernetes, Supabase, Cloudflare) to a repo and blocks CLI commands, yours or your AI agent's, that would run on the wrong one.  \
+  `cloudpin` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `cloud` · [![GitHub Repo stars](https://img.shields.io/github/stars/paureis/cloudpin?style=social)](https://github.com/paureis/cloudpin)
 - [firebase](https://firebase.google.com/docs/cli) — Firebase project management and deployment CLI.  \
   `firebase` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/firebase/firebase-tools?style=social)](https://github.com/firebase/firebase-tools)
 - [flyctl](https://fly.io/docs/flyctl/) — Fly.io command-line tool.  \
@@ -665,6 +675,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `modal` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `python` · also: `deploy` · [![GitHub Repo stars](https://img.shields.io/github/stars/modal-labs/modal-client?style=social)](https://github.com/modal-labs/modal-client)
 - [netlify](https://cli.netlify.com/) — Netlify CLI for local development and deployment.  \
   `netlify` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/netlify/cli?style=social)](https://github.com/netlify/cli)
+- [privy-cli](https://privy-cli.awesamarth.dev/) — Unofficial CLI for managing Privy accounts and apps (login methods, users, wallets, policies, webhooks) with JSON output.  \
+  `privy` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `api` · [![GitHub Repo stars](https://img.shields.io/github/stars/awesamarth/privy-cli?style=social)](https://github.com/awesamarth/privy-cli)
 - [stripe](https://docs.stripe.com/stripe-cli) — Stripe CLI for local webhooks, API calls, and developer workflows.  \
   `stripe` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/stripe/stripe-cli?style=social)](https://github.com/stripe/stripe-cli)
 - [supabase](https://supabase.com/docs/reference/cli/introduction) — Supabase local development and project management CLI.  \
@@ -749,6 +761,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `qdrant` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social)](https://github.com/qdrant/qdrant)
 - [redis-cli](https://redis.io/docs/latest/develop/tools/cli/) — Redis command-line client.  \
   `redis-cli` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/redis/redis?style=social)](https://github.com/redis/redis)
+- [rowsafe](https://rowsafe.sh/docs) — PostgreSQL health diagnostics and tuning CLI with reviewed fixes and MCP integration.  \
+  `rowsafe` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `sql`
 - [sqldef](https://github.com/sqldef/sqldef#readme) — Idempotent database schema management CLI reconciling desired DDL with database state.  \
   `sqldef` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/sqldef/sqldef?style=social)](https://github.com/sqldef/sqldef)
 - [sqlite3](https://www.sqlite.org/cli.html) — SQLite command-line shell.  \
@@ -788,6 +802,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `px` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `metrics` · [![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social)](https://github.com/Arize-ai/phoenix)
 - [py-spy](https://github.com/benfred/py-spy#readme) — Sampling profiler for Python applications visualizing bottlenecks without restarting.  \
   `py-spy` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · [![GitHub Repo stars](https://img.shields.io/github/stars/benfred/py-spy?style=social)](https://github.com/benfred/py-spy)
+- [rea](https://github.com/morluto/rea/blob/main/docs/cli.md) — Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron applications with evidence provenance.  \
+  `rea` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug`, `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/morluto/rea?style=social)](https://github.com/morluto/rea)
 - [strace](https://strace.io) — Diagnostic and debugging CLI monitoring system calls and signals produced by processes.  \
   `strace` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/strace/strace?style=social)](https://github.com/strace/strace)
 - [traceloop](https://www.traceloop.com/docs) — OpenLLMetry CLI for instrumenting agent tool calls with OpenTelemetry standards.  \
@@ -1106,12 +1122,16 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 
 - [acp](https://modelcontextprotocol.io) — Agent Communication Protocol CLI for agent-to-agent and tool discovery.  \
   `acp` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `agent`
+- [apn](https://github.com/nuanu-ai/agent-payment-node#readme) — Local buyer-side x402 payment runtime and stdio MCP tools for AI agents (Apple Silicon macOS and Node 24 only).  \
+  `apn` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `typescript` · [![GitHub Repo stars](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node?style=social)](https://github.com/nuanu-ai/agent-payment-node)
 - [composio](https://docs.composio.dev) — CLI toolchain providing 250+ production integrations and tool execution for agents.  \
   `composio` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/ComposioHQ/composio?style=social)](https://github.com/ComposioHQ/composio)
 - [fastmcp](https://github.com/jlowin/fastmcp#readme) — High-level Python CLI and framework for building, testing, and serving MCP tools.  \
   `fastmcp` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `python` · also: `build` · [![GitHub Repo stars](https://img.shields.io/github/stars/jlowin/fastmcp?style=social)](https://github.com/jlowin/fastmcp)
 - [hc](https://github.com/louis030195/hyperconsciousness#readme) — Developer-alpha CLI for encrypted, append-only notes and files with device sync and scoped MCP access.  \
   `hc` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp`, `data` · [![GitHub Repo stars](https://img.shields.io/github/stars/louis030195/hyperconsciousness?style=social)](https://github.com/louis030195/hyperconsciousness)
+- [kilobat](https://github.com/seifip/kilobat-cli#readme) — macOS network diagnostics and monitoring CLI with JSON output and a local MCP server.  \
+  `kilobat` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/seifip/kilobat-cli?style=social)](https://github.com/seifip/kilobat-cli)
 - [mcp-cli](https://github.com/wong2/mcp-cli#readme) — Interactive terminal REPL for communicating directly with MCP servers.  \
   `mcp-cli` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/wong2/mcp-cli?style=social)](https://github.com/wong2/mcp-cli)
 - [mcp-gateway](https://github.com/sparfenyuk/mcp-proxy#readme) — Multiplexing gateway CLI exposing several MCP servers under one endpoint.  \
@@ -1126,6 +1146,10 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `mcpm` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/pathwaycom/mcpm?style=social)](https://github.com/pathwaycom/mcpm)
 - [mcptools](https://github.com/f/mcptools#readme) — Command-line utilities for interacting with and debugging MCP servers.  \
   `mcptools` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent`, `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/f/mcptools?style=social)](https://github.com/f/mcptools)
+- [nexscope](https://www.nexscope.ai/blog/introducing-nexscope-cli-ecommerce-tools-and-product-reports-in-your-terminal) — Ecommerce tool discovery, bounded MCP API calls, and offline product comparison reports.  \
+  `nexscope` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `mcp`, `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/nexscope-ai/nexscope-cli?style=social)](https://github.com/nexscope-ai/nexscope-cli)
+- [rea](https://github.com/morluto/rea/blob/main/docs/cli.md) — Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron applications with evidence provenance.  \
+  `rea` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug`, `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/morluto/rea?style=social)](https://github.com/morluto/rea)
 - [smithery](https://smithery.ai/docs) — Registry and package installer CLI for discovering and running MCP servers.  \
   `smithery` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/smithery-ai/cli?style=social)](https://github.com/smithery-ai/cli)
 - [supergateway](https://github.com/supercorp-ai/supergateway#readme) — Gateway for exposing MCP stdio servers over SSE or HTTP-compatible transports.  \
@@ -1197,6 +1221,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `helicone` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `network` · [![GitHub Repo stars](https://img.shields.io/github/stars/Helicone/helicone?style=social)](https://github.com/Helicone/helicone)
 - [httpie](https://httpie.io/docs/cli) — Human-friendly command-line HTTP client.  \
   `http` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/httpie/cli?style=social)](https://github.com/httpie/cli)
+- [kilobat](https://github.com/seifip/kilobat-cli#readme) — macOS network diagnostics and monitoring CLI with JSON output and a local MCP server.  \
+  `kilobat` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/seifip/kilobat-cli?style=social)](https://github.com/seifip/kilobat-cli)
 - [litellm](https://docs.litellm.ai) — Universal proxy CLI translating OpenAI format to 100+ LLM APIs with load balancing.  \
   `litellm` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social)](https://github.com/BerriAI/litellm)
 - [localtunnel](https://localtunnel.github.io/www/) — Lightweight command-line utility exposing localhost to the web for quick testing.  \
@@ -1402,10 +1428,14 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `fzf` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/junegunn/fzf?style=social)](https://github.com/junegunn/fzf)
 - [grep](https://www.gnu.org/software/grep/manual/) — Classic line-oriented text search.  \
   `grep` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all`
+- [keenable](https://docs.keenable.ai/cli) — Search the web and fetch pages as clean markdown from the terminal, with YAML or JSON output for agents.  \
+  `keenable` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/keenableai/keenable-cli?style=social)](https://github.com/keenableai/keenable-cli)
 - [khoj](https://docs.khoj.dev) — Personal AI agent CLI for searching local markdown, PDFs, repositories, and notes.  \
   `khoj` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=social)](https://github.com/khoj-ai/khoj)
 - [logcli](https://grafana.com/docs/loki/latest/tools/logcli/) — Command-line interface for querying and streaming logs from Grafana Loki clusters.  \
   `logcli` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/loki?style=social)](https://github.com/grafana/loki)
+- [nexscope](https://www.nexscope.ai/blog/introducing-nexscope-cli-ecommerce-tools-and-product-reports-in-your-terminal) — Ecommerce tool discovery, bounded MCP API calls, and offline product comparison reports.  \
+  `nexscope` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `mcp`, `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/nexscope-ai/nexscope-cli?style=social)](https://github.com/nexscope-ai/nexscope-cli)
 - [qdrant](https://qdrant.tech/documentation/) — Production-grade vector search engine CLI managing knowledge collections for agents.  \
   `qdrant` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social)](https://github.com/qdrant/qdrant)
 - [rg](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md) — Fast recursive text search for codebases.  \
@@ -1442,6 +1472,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `cargo-vet` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `rust` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/mozilla/cargo-vet?style=social)](https://github.com/mozilla/cargo-vet)
 - [checkov](https://www.checkov.io) — Static analysis tool for infrastructure-as-code security and compliance policies.  \
   `checkov` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `infra` · [![GitHub Repo stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social)](https://github.com/bridgecrewio/checkov)
+- [cloudpin](https://github.com/paureis/cloudpin#readme) — Pins cloud accounts (Azure, AWS, GCP, Vercel, GitHub, Kubernetes, Supabase, Cloudflare) to a repo and blocks CLI commands, yours or your AI agent's, that would run on the wrong one.  \
+  `cloudpin` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `cloud` · [![GitHub Repo stars](https://img.shields.io/github/stars/paureis/cloudpin?style=social)](https://github.com/paureis/cloudpin)
 - [cosign](https://docs.sigstore.dev/cosign/) — Container image and artifact signing CLI from Sigstore.  \
   `cosign` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/sigstore/cosign?style=social)](https://github.com/sigstore/cosign)
 - [cyclonedx-cli](https://cyclonedx.org) — CLI tool for analyzing, converting, and diffing CycloneDX Software Bill of Materials.  \
@@ -1474,6 +1506,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `pip-licenses` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `python` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/raimon49/pip-licenses?style=social)](https://github.com/raimon49/pip-licenses)
 - [promptfoo](https://www.promptfoo.dev/docs/intro/) — CLI for testing, evaluating, and red-teaming LLM applications and agent prompts.  \
   `promptfoo` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `security` · [![GitHub Repo stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=social)](https://github.com/promptfoo/promptfoo)
+- [rea](https://github.com/morluto/rea/blob/main/docs/cli.md) — Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron applications with evidence provenance.  \
+  `rea` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug`, `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/morluto/rea?style=social)](https://github.com/morluto/rea)
 - [safety](https://docs.safetycli.com) — Python dependency vulnerability and security advisory scanner CLI.  \
   `safety` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `python` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/pyupio/safety?style=social)](https://github.com/pyupio/safety)
 - [scorecard](https://scorecard.dev) — OpenSSF tool analyzing open-source repositories against security best practices.  \
@@ -1686,6 +1720,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `xcodebuild` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `swift`, `objective-c` · also: `test`, `mobile`
 - [yarn](https://yarnpkg.com/cli) — JavaScript package manager.  \
   `yarn` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `javascript`, `typescript` · also: `build`, `test`
+- [yylo-benchmark](https://github.com/yylo-dev/yylo-benchmark#readme) — Thin trusted-host experiment runner for historical Ledger tasks, supplied coding prompts, and workflows.  \
+  `yylo-benchmark` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/yylo-dev/yylo-benchmark?style=social)](https://github.com/yylo-dev/yylo-benchmark)
 
 ### text
 
