@@ -1,0 +1,19 @@
+name: workflow-smoke-test
+binary: workflow-smoke-test
+aliases: []
+category:
+- test
+lang:
+- all
+summary: Temporary card used to verify the generated README update workflow.
+homepage: https://example.com/
+docs: https://example.com/
+detect:
+  version_args:
+  - --version
+risk:
+  level: low
+  effects: []
+  requires_auth: false
+  destructive: false
+  confirmation_required_for: []
