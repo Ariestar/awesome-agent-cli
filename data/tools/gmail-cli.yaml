@@ -1,0 +1,42 @@
+name: gmail-cli
+binary: gmail
+aliases: []
+category:
+- api
+- automation
+lang:
+- all
+summary: Gmail and Google Calendar client for the terminal with JSON output for scripts and agents.
+homepage: https://github.com/nks-hub/gmail-cli
+docs: https://github.com/nks-hub/gmail-cli#readme
+detect:
+  version_args:
+  - --version
+  local:
+    files: []
+use_when:
+- Searching, reading or labelling Gmail messages from a script or an agent with --json output
+- Downloading attachments or sending mail and drafts with attachments from the shell
+- Listing Google Calendar events for an account already signed in with gmail auth login
+avoid_when:
+- No Google Cloud OAuth client has been set up for the account
+- The task only needs to read a local mbox or Maildir
+risk:
+  level: high
+  effects:
+  - network_access
+  - remote_read
+  - remote_write
+  - requires_auth
+  - secret_exposure
+  - write_files
+  requires_auth: true
+  destructive: true
+  confirmation_required_for:
+  - sending mail, replies or drafts
+  - modify --trash or --spam on message lists
+  - bulk label changes on search results
+guardrails:
+- Run the search with --json and check the message ids before passing them to modify.
+- Confirm recipients and attachments with the user before gmail send or gmail reply.
+- Keep the OAuth token files out of agent context and out of repositories.
