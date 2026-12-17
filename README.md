@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 470](https://img.shields.io/badge/tools-470-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **469** |
+| Tool cards | **470** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
-| GitHub-backed tools | **387** with live star badges |
-| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
+| GitHub-backed tools | **388** with live star badges |
+| Risk distribution | Low: **95** · Medium: **224** · High: **151** |
 
 ## Quick use
 
@@ -112,9 +112,9 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | --- | ---: | ---: | ---: | ---: | --- |
 | [`agent`](#agent) | 108 | 12 | 29 | 67 | control plane |
 | [`agent-context`](#agent-context) | 27 | 18 | 3 | 6 | control plane |
-| [`api`](#api) | 14 | 3 | 9 | 2 | control plane |
+| [`api`](#api) | 15 | 3 | 9 | 3 | control plane |
 | [`archive`](#archive) | 4 | 0 | 4 | 0 | operator surface |
-| [`automation`](#automation) | 33 | 4 | 16 | 13 | control plane |
+| [`automation`](#automation) | 34 | 4 | 16 | 14 | control plane |
 | [`benchmark`](#benchmark) | 2 | 0 | 1 | 1 | control plane |
 | [`browser-test`](#browser-test) | 2 | 0 | 1 | 1 | control plane |
 | [`build`](#build) | 33 | 1 | 28 | 4 | control plane |
@@ -166,8 +166,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 - [`agent`](#agent) — 108 tools
 - [`test`](#test) — 44 tools
 - [`package-manager`](#package-manager) — 42 tools
+- [`automation`](#automation) — 34 tools
 - [`security`](#security) — 34 tools
-- [`automation`](#automation) — 33 tools
 - [`build`](#build) — 33 tools
 - [`runtime`](#runtime) — 31 tools
 - [`environment`](#environment) — 29 tools
@@ -458,6 +458,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `buf` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `protobuf` · [![GitHub Repo stars](https://img.shields.io/github/stars/bufbuild/buf?style=social)](https://github.com/bufbuild/buf)
 - [dredd](https://dredd.org) — Contract testing tool CLI validating backend API implementation against documentation.  \
   `dredd` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `test` · [![GitHub Repo stars](https://img.shields.io/github/stars/apiaryio/dredd?style=social)](https://github.com/apiaryio/dredd)
+- [gmail-cli](https://github.com/nks-hub/gmail-cli#readme) — Gmail and Google Calendar client for the terminal with JSON output for scripts and agents.  \
+  `gmail` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `automation` · [![GitHub Repo stars](https://img.shields.io/github/stars/nks-hub/gmail-cli?style=social)](https://github.com/nks-hub/gmail-cli)
 - [grpcurl](https://github.com/fullstorydev/grpcurl#readme) — Command-line gRPC client for inspecting and calling services.  \
   `grpcurl` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `protobuf` · [![GitHub Repo stars](https://img.shields.io/github/stars/fullstorydev/grpcurl?style=social)](https://github.com/fullstorydev/grpcurl)
 - [hurl](https://hurl.dev) — Command-line HTTP request runner and test suite tool using simple plain text syntax.  \
@@ -510,6 +512,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `entr` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `build` · [![GitHub Repo stars](https://img.shields.io/github/stars/eradman/entr?style=social)](https://github.com/eradman/entr)
 - [foreman](https://github.com/ddollar/foreman#readme) — Application lifecycle manager for Procfile-based web and worker processes.  \
   `foreman` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `ruby` · [![GitHub Repo stars](https://img.shields.io/github/stars/ddollar/foreman?style=social)](https://github.com/ddollar/foreman)
+- [gmail-cli](https://github.com/nks-hub/gmail-cli#readme) — Gmail and Google Calendar client for the terminal with JSON output for scripts and agents.  \
+  `gmail` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `automation` · [![GitHub Repo stars](https://img.shields.io/github/stars/nks-hub/gmail-cli?style=social)](https://github.com/nks-hub/gmail-cli)
 - [gptscript](https://docs.gptscript.ai) — Natural language script execution engine that translates English files into CLI workflows.  \
   `gptscript` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `automation` · [![GitHub Repo stars](https://img.shields.io/github/stars/gptscript-ai/gptscript?style=social)](https://github.com/gptscript-ai/gptscript)
 - [guidance](https://guidance.readthedocs.io) — Microsoft templating and constrained generation CLI for interweaving generation and logic.  \
