@@ -1150,6 +1150,7 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `nexscope` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `mcp`, `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/nexscope-ai/nexscope-cli?style=social)](https://github.com/nexscope-ai/nexscope-cli)
 - [rea](https://github.com/morluto/rea/blob/main/docs/cli.md) — Local CLI and MCP tools for agents to inspect binaries and JavaScript/Electron applications with evidence provenance.  \
   `rea` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug`, `mcp` · [![GitHub Repo stars](https://img.shields.io/github/stars/morluto/rea?style=social)](https://github.com/morluto/rea)
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [smithery](https://smithery.ai/docs) — Registry and package installer CLI for discovering and running MCP servers.  \
   `smithery` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/smithery-ai/cli?style=social)](https://github.com/smithery-ai/cli)
 - [supergateway](https://github.com/supercorp-ai/supergateway#readme) — Gateway for exposing MCP stdio servers over SSE or HTTP-compatible transports.  \
