@@ -1,0 +1,30 @@
+name: unsaid
+binary: unsaid
+aliases: []
+category:
+- agent
+lang:
+- all
+summary: Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
+homepage: https://github.com/pzzaworks/unsaid
+docs: https://unsaid.pzza.works
+detect:
+  version_args:
+  - --version
+use_when:
+- A prompt may leave decisions open that should be settled before coding
+avoid_when:
+- The cost of several agent runs is not acceptable
+risk:
+  level: high
+  effects:
+  - read_files
+  - write_files
+  - execute_code
+  - network_access
+  requires_auth: false
+  destructive: false
+  confirmation_required_for:
+  - running several agents on one prompt
+guardrails:
+- Use unsaid plan first, which asks for decisions without having the code written.

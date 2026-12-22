@@ -1,0 +1,27 @@
+name: byheart
+binary: byheart
+aliases: []
+category:
+- agent
+- lint
+lang:
+- all
+summary: Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
+homepage: https://github.com/pzzaworks/byheart
+docs: https://byheart.pzza.works
+detect:
+  version_args:
+  - --version
+use_when:
+- Checking whether imports an agent wrote from memory exist in the installed packages
+avoid_when:
+- Dependencies are not installed yet
+risk:
+  level: medium
+  effects:
+  - read_files
+  - write_files
+  requires_auth: false
+  destructive: false
+  confirmation_required_for:
+  - writing agent hooks with init
