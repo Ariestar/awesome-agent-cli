@@ -1,0 +1,27 @@
+name: trodden
+binary: trodden
+aliases: []
+category:
+- agent-context
+- agent
+lang:
+- all
+summary: Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.
+homepage: https://github.com/pzzaworks/trodden
+docs: https://trodden.pzza.works
+detect:
+  version_args:
+  - --version
+use_when:
+- Agents keep opening files that do not exist in a repository
+avoid_when:
+- There are no earlier agent sessions for the repository
+risk:
+  level: medium
+  effects:
+  - read_files
+  - write_files
+  requires_auth: false
+  destructive: false
+  confirmation_required_for:
+  - writing agent hooks with init

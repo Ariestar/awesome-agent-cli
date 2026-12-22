@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 472](https://img.shields.io/badge/tools-472-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **469** |
+| Tool cards | **472** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
-| GitHub-backed tools | **387** with live star badges |
-| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
+| GitHub-backed tools | **390** with live star badges |
+| Risk distribution | Low: **95** · Medium: **226** · High: **151** |
 
 ## Quick use
 
@@ -110,8 +110,8 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 
 | Category | Total | Low | Medium | High | Posture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [`agent`](#agent) | 108 | 12 | 29 | 67 | control plane |
-| [`agent-context`](#agent-context) | 27 | 18 | 3 | 6 | control plane |
+| [`agent`](#agent) | 111 | 12 | 31 | 68 | control plane |
+| [`agent-context`](#agent-context) | 28 | 18 | 4 | 6 | control plane |
 | [`api`](#api) | 14 | 3 | 9 | 2 | control plane |
 | [`archive`](#archive) | 4 | 0 | 4 | 0 | operator surface |
 | [`automation`](#automation) | 33 | 4 | 16 | 13 | control plane |
@@ -135,7 +135,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`image`](#image) | 2 | 0 | 2 | 0 | operator surface |
 | [`infra`](#infra) | 15 | 2 | 5 | 8 | control plane |
 | [`kubernetes`](#kubernetes) | 12 | 0 | 3 | 9 | control plane |
-| [`lint`](#lint) | 21 | 10 | 11 | 0 | operator surface |
+| [`lint`](#lint) | 22 | 10 | 12 | 0 | operator surface |
 | [`mcp`](#mcp) | 18 | 2 | 6 | 10 | control plane |
 | [`metrics`](#metrics) | 10 | 5 | 5 | 0 | operator surface |
 | [`mobile`](#mobile) | 11 | 0 | 5 | 6 | control plane |
@@ -163,7 +163,7 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 <details open>
 <summary><strong>Popular categories</strong></summary>
 
-- [`agent`](#agent) — 108 tools
+- [`agent`](#agent) — 111 tools
 - [`test`](#test) — 44 tools
 - [`package-manager`](#package-manager) — 42 tools
 - [`security`](#security) — 34 tools
@@ -214,6 +214,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `browserbase` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `cloud`
 - [butterfish](https://butterfish.run) — Terminal wrapper and shell booster embedding AI into interactive bash and zsh sessions.  \
   `butterfish` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `shell` · [![GitHub Repo stars](https://img.shields.io/github/stars/bakks/butterfish?style=social)](https://github.com/bakks/butterfish)
+- [byheart](https://byheart.pzza.works) — Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.  \
+  `byheart` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `lint` · [![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/byheart?style=social)](https://github.com/pzzaworks/byheart)
 - [cagent](https://github.com/canonical/cagent#readme) — Canonical agentic CLI tool for autonomous task execution and system diagnosis on Linux.  \
   `cagent` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `system` · [![GitHub Repo stars](https://img.shields.io/github/stars/canonical/cagent?style=social)](https://github.com/canonical/cagent)
 - [camel](https://docs.camel-ai.org) — Communicative Agents for Mind Exploration multi-agent role-playing CLI.  \
@@ -378,10 +380,14 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `toolhouse` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp`
 - [tree-ring](https://github.com/TerminallyLazy/Tree-Ring-Memory#readme) — Local-first Rust CLI/TUI for AI-agent memory lifecycle.  \
   `tree-ring` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social)](https://github.com/TerminallyLazy/Tree-Ring-Memory)
+- [trodden](https://trodden.pzza.works) — Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.  \
+  `trodden` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/trodden?style=social)](https://github.com/pzzaworks/trodden)
 - [typechat](https://microsoft.github.io/TypeChat/) — Schema-guided prompt construction and validation CLI ensuring typed JSON responses.  \
   `typechat` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `test` · [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/TypeChat?style=social)](https://github.com/microsoft/TypeChat)
 - [ufo](https://microsoft.github.io/UFO/) — Microsoft UI-Focused OS agent CLI for automating Windows and desktop applications.  \
   `ufo` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `python` · also: `automation` · [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/UFO?style=social)](https://github.com/microsoft/UFO)
+- [unsaid](https://unsaid.pzza.works) — Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.  \
+  `unsaid` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/unsaid?style=social)](https://github.com/pzzaworks/unsaid)
 - [warp-cli](https://docs.warp.dev) — Warp terminal AI assistant integrating documentation lookup and command generation.  \
   `warp-cli` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `shell`
 - [wave-cli](https://docs.waveterm.dev) — Wave terminal agent CLI integrating graphical widgets and AI command cards.  \
@@ -445,6 +451,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `trafilatura` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `python` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/adbar/trafilatura?style=social)](https://github.com/adbar/trafilatura)
 - [tree-ring](https://github.com/TerminallyLazy/Tree-Ring-Memory#readme) — Local-first Rust CLI/TUI for AI-agent memory lifecycle.  \
   `tree-ring` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/TerminallyLazy/Tree-Ring-Memory?style=social)](https://github.com/TerminallyLazy/Tree-Ring-Memory)
+- [trodden](https://trodden.pzza.works) — Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.  \
+  `trodden` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `agent` · [![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/trodden?style=social)](https://github.com/pzzaworks/trodden)
 - [unstructured](https://docs.unstructured.io) — Data ingestion CLI for preprocessing unstructured files into clean text chunks for RAG.  \
   `unstructured-ingest` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `text` · [![GitHub Repo stars](https://img.shields.io/github/stars/Unstructured-IO/unstructured?style=social)](https://github.com/Unstructured-IO/unstructured)
 - [whisper](https://github.com/openai/whisper#readme) — OpenAI automatic speech recognition CLI converting audio recordings to text.  \
@@ -1081,6 +1089,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `bandit` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `python` · also: `lint` · [![GitHub Repo stars](https://img.shields.io/github/stars/PyCQA/bandit?style=social)](https://github.com/PyCQA/bandit)
 - [biome](https://biomejs.dev/reference/cli/) — Fast formatter and linter for JavaScript, TypeScript, JSON, and CSS.  \
   `biome` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `javascript`, `typescript`, `json`, `css` · [![GitHub Repo stars](https://img.shields.io/github/stars/biomejs/biome?style=social)](https://github.com/biomejs/biome)
+- [byheart](https://byheart.pzza.works) — Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.  \
+  `byheart` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `lint` · [![GitHub Repo stars](https://img.shields.io/github/stars/pzzaworks/byheart?style=social)](https://github.com/pzzaworks/byheart)
 - [cargo-clippy](https://doc.rust-lang.org/clippy/) — Rust linter distributed as a Cargo subcommand.  \
   `cargo-clippy` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `rust` · [![GitHub Repo stars](https://img.shields.io/github/stars/rust-lang/rust-clippy?style=social)](https://github.com/rust-lang/rust-clippy)
 - [clang-tidy](https://clang.llvm.org/extra/clang-tidy/) — C and C++ linter and static analysis tool.  \
