@@ -39,7 +39,7 @@ AI coding agents do not just need a list of binaries. They need operational cont
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
 | GitHub-backed tools | **388** with live star badges |
-| Risk distribution | Low: **95** · Medium: **225** · High: **150** |
+| Risk distribution | Low: **95** · Medium: **224** · High: **151** |
 
 ## Quick use
 
@@ -124,7 +124,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`container`](#container) | 11 | 3 | 3 | 5 | control plane |
 | [`data`](#data) | 3 | 0 | 2 | 1 | control plane |
 | [`database`](#database) | 22 | 4 | 10 | 8 | control plane |
-| [`debug`](#debug) | 19 | 4 | 10 | 5 | control plane |
+| [`debug`](#debug) | 19 | 4 | 9 | 6 | control plane |
 | [`deploy`](#deploy) | 10 | 0 | 1 | 9 | control plane |
 | [`device`](#device) | 2 | 0 | 0 | 2 | control plane |
 | [`docs`](#docs) | 24 | 15 | 7 | 2 | control plane |
@@ -136,7 +136,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`infra`](#infra) | 15 | 2 | 5 | 8 | control plane |
 | [`kubernetes`](#kubernetes) | 12 | 0 | 3 | 9 | control plane |
 | [`lint`](#lint) | 21 | 10 | 11 | 0 | operator surface |
-| [`mcp`](#mcp) | 19 | 2 | 7 | 10 | control plane |
+| [`mcp`](#mcp) | 19 | 2 | 6 | 11 | control plane |
 | [`metrics`](#metrics) | 10 | 5 | 5 | 0 | operator surface |
 | [`mobile`](#mobile) | 11 | 0 | 5 | 6 | control plane |
 | [`network`](#network) | 25 | 1 | 15 | 9 | control plane |
@@ -807,7 +807,7 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 - [strace](https://strace.io) — Diagnostic and debugging CLI monitoring system calls and signals produced by processes.  \
   `strace` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/strace/strace?style=social)](https://github.com/strace/strace)
 - [taskade](https://github.com/taskade/cli#readme) — Connects an MCP client such as Claude Code, Codex or VS Code to the hosted Taskade MCP server, and checks why a connection fails.  \
-  `taskade` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/taskade/cli?style=social)](https://github.com/taskade/cli)
+  `taskade` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/taskade/cli?style=social)](https://github.com/taskade/cli)
 - [traceloop](https://www.traceloop.com/docs) — OpenLLMetry CLI for instrumenting agent tool calls with OpenTelemetry standards.  \
   `traceloop` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `metrics` · [![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social)](https://github.com/traceloop/openllmetry)
 - [valgrind](https://valgrind.org/docs/manual/manual.html) — Instrumentation framework for memory debugging, leak detection, and profiling.  \
@@ -1157,7 +1157,7 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 - [supergateway](https://github.com/supercorp-ai/supergateway#readme) — Gateway for exposing MCP stdio servers over SSE or HTTP-compatible transports.  \
   `supergateway` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent`, `network` · [![GitHub Repo stars](https://img.shields.io/github/stars/supercorp-ai/supergateway?style=social)](https://github.com/supercorp-ai/supergateway)
 - [taskade](https://github.com/taskade/cli#readme) — Connects an MCP client such as Claude Code, Codex or VS Code to the hosted Taskade MCP server, and checks why a connection fails.  \
-  `taskade` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/taskade/cli?style=social)](https://github.com/taskade/cli)
+  `taskade` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `debug` · [![GitHub Repo stars](https://img.shields.io/github/stars/taskade/cli?style=social)](https://github.com/taskade/cli)
 - [toolhouse](https://docs.toolhouse.ai) — Tool runtime and CLI for injecting real-world actions into agent models.  \
   `toolhouse` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `mcp`
 
