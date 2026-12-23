@@ -1,0 +1,38 @@
+name: taskade
+binary: taskade
+aliases: []
+category:
+- mcp
+- debug
+lang:
+- all
+summary: Connects an MCP client such as Claude Code, Codex or VS Code to the hosted Taskade MCP server, and checks why a connection fails.
+homepage: https://github.com/taskade/cli
+docs: https://github.com/taskade/cli#readme
+detect:
+  version_args:
+  - --version
+use_when:
+- Previewing the change that adds the hosted Taskade MCP server to an MCP client on this machine, with plug <client> --json, which changes nothing
+- Applying that change with plug <client> --yes, after the user agrees
+- Finding out why a Taskade MCP connection fails, with doctor --json, which changes nothing
+avoid_when:
+- Reading or changing Taskade projects, tasks or agents, because the MCP server does that and this CLI does not
+- The client is Claude Desktop, where plug prints the steps and a person adds the connector
+risk:
+  level: high
+  effects:
+  - read_files
+  - write_files
+  - network_access
+  - secret_exposure
+  requires_auth: false
+  destructive: false
+  confirmation_required_for:
+  - plug with --yes, which changes the config of an MCP client or runs the add command of that client
+  - plug with --token, which can store a personal access token in that config
+guardrails:
+- Run plug <client> --json without --yes first, and show the user the change before you apply it.
+- Without --yes, plug changes a client config only after a person answers y in a terminal.
+- Read the token only from TASKADE_TOKEN, and never put it on the command line.
+- Do not commit a project config that holds a token.
