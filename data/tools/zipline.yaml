@@ -1,0 +1,46 @@
+name: zipline
+binary: zipline
+aliases: []
+category:
+- ci
+lang:
+- all
+summary: Read, search and rerun GitHub Actions jobs on Zipline hosted runners, and move workflows to them by pull request.
+homepage: https://zipline.fast/
+docs: https://zipline.fast/docs/for-agents
+detect:
+  version_args:
+  - --version
+  local:
+    files: []
+    dirs:
+    - .github/workflows
+    package_json:
+      package_manager_prefixes: []
+use_when:
+- Find failed GitHub Actions runs on Zipline runners and search their job logs
+- Rerun the failed jobs of a run and wait for the result
+- Preview and open the pull request that changes runs-on labels to Zipline
+avoid_when:
+- The repository is not connected to a Zipline organization
+- The jobs need macOS, Windows, Arm or GPU runners
+risk:
+  level: high
+  effects:
+  - network_access
+  - remote_read
+  - remote_write
+  - requires_auth
+  - secret_exposure
+  - vcs_mutation
+  requires_auth: true
+  destructive: true
+  confirmation_required_for:
+  - opening switch pull requests
+  - rerunning or canceling runs
+  - deleting caches
+  - changing organization settings or members
+guardrails:
+- Check zipline auth status --json first. Sign-in needs a person to approve the matching code in the browser.
+- Preview with zipline switch show before zipline switch open, and leave the merge to the user.
+- Keep the output of zipline auth token out of logs and chats.

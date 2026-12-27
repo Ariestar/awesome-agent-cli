@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 470](https://img.shields.io/badge/tools-470-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **469** |
+| Tool cards | **470** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
 | GitHub-backed tools | **387** with live star badges |
-| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
+| Risk distribution | Low: **95** · Medium: **224** · High: **151** |
 
 ## Quick use
 
@@ -118,7 +118,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`benchmark`](#benchmark) | 2 | 0 | 1 | 1 | control plane |
 | [`browser-test`](#browser-test) | 2 | 0 | 1 | 1 | control plane |
 | [`build`](#build) | 33 | 1 | 28 | 4 | control plane |
-| [`ci`](#ci) | 3 | 1 | 1 | 1 | control plane |
+| [`ci`](#ci) | 4 | 1 | 1 | 2 | control plane |
 | [`cloud`](#cloud) | 14 | 0 | 2 | 12 | control plane |
 | [`compiler`](#compiler) | 2 | 0 | 2 | 0 | operator surface |
 | [`container`](#container) | 11 | 3 | 3 | 5 | control plane |
@@ -650,6 +650,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `act` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · [![GitHub Repo stars](https://img.shields.io/github/stars/nektos/act?style=social)](https://github.com/nektos/act)
 - [actionlint](https://github.com/rhysd/actionlint#readme) — Static checker for GitHub Actions workflow files.  \
   `actionlint` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `yaml` · also: `lint` · [![GitHub Repo stars](https://img.shields.io/github/stars/rhysd/actionlint?style=social)](https://github.com/rhysd/actionlint)
+- [zipline](https://zipline.fast/docs/for-agents) — Read, search and rerun GitHub Actions jobs on Zipline hosted runners, and move workflows to them by pull request.  \
+  `zipline` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all`
 - [zizmor](https://docs.zizmor.sh/) — Static security analyzer for GitHub Actions workflows.  \
   `zizmor` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `yaml` · also: `security` · [![GitHub Repo stars](https://img.shields.io/github/stars/zizmorcore/zizmor?style=social)](https://github.com/zizmorcore/zizmor)
 
