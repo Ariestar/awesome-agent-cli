@@ -1,0 +1,38 @@
+name: skillmd-lint
+binary: skillmd-lint
+aliases: []
+category:
+- lint
+- agent-context
+lang:
+- markdown
+platform:
+- local
+summary: Offline linter for SKILL.md files with 34 rules and a JSON Schema for frontmatter.
+homepage: https://github.com/Mine-FNL/skillmd-lint
+docs: https://github.com/Mine-FNL/skillmd-lint#readme
+detect:
+  version_args:
+  - --version
+  local:
+    files:
+    - SKILL.md
+    dirs: []
+    package_json:
+      package_manager_prefixes: []
+use_when:
+- Validate a SKILL.md file or a skill folder before committing it
+- Gate skill changes in pre-commit or CI, where any error exits non-zero
+avoid_when:
+- The repository has no SKILL.md files
+- A model-based review is wanted instead of an offline rule check
+risk:
+  level: low
+  effects:
+  - read_files
+  requires_auth: false
+  destructive: false
+  confirmation_required_for: []
+guardrails:
+- Run it from the repository root so relative skill paths resolve.
+- Treat warnings as advisory unless --strict is passed, which turns them into errors.

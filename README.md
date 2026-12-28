@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 470](https://img.shields.io/badge/tools-470-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **469** |
+| Tool cards | **470** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
-| GitHub-backed tools | **387** with live star badges |
-| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
+| GitHub-backed tools | **388** with live star badges |
+| Risk distribution | Low: **96** · Medium: **224** · High: **150** |
 
 ## Quick use
 
@@ -111,7 +111,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | Category | Total | Low | Medium | High | Posture |
 | --- | ---: | ---: | ---: | ---: | --- |
 | [`agent`](#agent) | 108 | 12 | 29 | 67 | control plane |
-| [`agent-context`](#agent-context) | 27 | 18 | 3 | 6 | control plane |
+| [`agent-context`](#agent-context) | 28 | 19 | 3 | 6 | control plane |
 | [`api`](#api) | 14 | 3 | 9 | 2 | control plane |
 | [`archive`](#archive) | 4 | 0 | 4 | 0 | operator surface |
 | [`automation`](#automation) | 33 | 4 | 16 | 13 | control plane |
@@ -135,7 +135,7 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`image`](#image) | 2 | 0 | 2 | 0 | operator surface |
 | [`infra`](#infra) | 15 | 2 | 5 | 8 | control plane |
 | [`kubernetes`](#kubernetes) | 12 | 0 | 3 | 9 | control plane |
-| [`lint`](#lint) | 21 | 10 | 11 | 0 | operator surface |
+| [`lint`](#lint) | 22 | 11 | 11 | 0 | operator surface |
 | [`mcp`](#mcp) | 18 | 2 | 6 | 10 | control plane |
 | [`metrics`](#metrics) | 10 | 5 | 5 | 0 | operator surface |
 | [`mobile`](#mobile) | 11 | 0 | 5 | 6 | control plane |
@@ -435,6 +435,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `repomix` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent`, `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/yamadashy/repomix?style=social)](https://github.com/yamadashy/repomix)
 - [sivtr](https://sivtr.dev) — Local terminal activity and AI session memory indexing CLI for agent context retrieval.  \
   `sivtr` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `search` · [![GitHub Repo stars](https://img.shields.io/github/stars/sivtr/sivtr?style=social)](https://github.com/sivtr/sivtr)
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint#readme) — Offline linter for SKILL.md files with 34 rules and a JSON Schema for frontmatter.  \
+  `skillmd-lint` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `markdown` · also: `agent-context` · [![GitHub Repo stars](https://img.shields.io/github/stars/Mine-FNL/skillmd-lint?style=social)](https://github.com/Mine-FNL/skillmd-lint)
 - [skills](https://github.com/vercel-labs/skills#readme) — npx-powered CLI for discovering, installing, updating, and syncing portable agent skills.  \
   `npx` · ![risk: high](https://img.shields.io/badge/risk-high-cf222e) · lang: `all` · also: `agent-context`, `package-manager` · [![GitHub Repo stars](https://img.shields.io/github/stars/vercel-labs/skills?style=social)](https://github.com/vercel-labs/skills)
 - [summarize](https://github.com/steven-tey/summarize#readme) — Command-line utility generating hierarchical AST summaries of files for agents.  \
@@ -1105,6 +1107,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
   `secretlint` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `lint` · [![GitHub Repo stars](https://img.shields.io/github/stars/secretlint/secretlint?style=social)](https://github.com/secretlint/secretlint)
 - [shellcheck](https://www.shellcheck.net/wiki/Home) — Static analysis tool for shell scripts.  \
   `shellcheck` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `shell` · [![GitHub Repo stars](https://img.shields.io/github/stars/koalaman/shellcheck?style=social)](https://github.com/koalaman/shellcheck)
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint#readme) — Offline linter for SKILL.md files with 34 rules and a JSON Schema for frontmatter.  \
+  `skillmd-lint` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `markdown` · also: `agent-context` · [![GitHub Repo stars](https://img.shields.io/github/stars/Mine-FNL/skillmd-lint?style=social)](https://github.com/Mine-FNL/skillmd-lint)
 - [sourcery](https://docs.sourcery.ai) — Command-line refactoring and code review agent checking Python, JavaScript, and TypeScript.  \
   `sourcery` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `python` · also: `formatter`
 - [spectral](https://stoplight.io/open-source/spectral) — Flexible JSON/YAML linter for validating OpenAPI, AsyncAPI, and schema conventions.  \
