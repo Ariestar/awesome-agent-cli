@@ -1,0 +1,29 @@
+name: svgdiagram-ai
+binary: svgdiagram-ai
+aliases:
+- svgdiagram
+category:
+- mcp
+- agent
+- diagrams
+lang:
+- typescript
+- all
+summary: Open-source CLI and local MCP server for rendering editable SVG diagrams from 1,073 templates in 15 languages with zero API keys.
+homepage: https://svgdiagram.ai
+docs: https://docs.svgdiagram.ai
+detect:
+  version_args:
+  - --version
+use_when:
+- Generating editable vector SVG diagrams (flowcharts, architecture, timelines, org charts) locally from AI agents or CLI scripts
+- Serving diagram template search and rendering tools over stdio MCP via npx svgdiagram-ai mcp
+avoid_when:
+- Rendering photorealistic raster images or hand-drawn whiteboard sketches
+risk:
+  level: low
+  effects:
+  - filesystem_write
+  requires_auth: false
+  destructive: false
+  confirmation_required_for: []
