@@ -1,0 +1,36 @@
+name: cadaver
+binary: cadaver
+category:
+- image
+- docs
+lang:
+- all
+platform:
+- local
+summary: Headless CAD CLI that reads, edits, converts, and renders DWG and DXF drawings.
+homepage: https://github.com/Archee-Studio/cadaver
+docs: https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md
+detect:
+  version_args:
+  - --version
+  local:
+    files: []
+    dirs: []
+    package_json:
+      package_manager_prefixes: []
+use_when:
+- Inspect, edit, convert, or render DWG and DXF drawings without a CAD program
+avoid_when:
+- The output must be certified for use in AutoCAD without a second check
+risk:
+  level: medium
+  effects:
+  - read_files
+  - write_files
+  requires_auth: false
+  destructive: false
+  confirmation_required_for:
+  - overwriting source drawings
+guardrails:
+- Write to a new file and keep the original drawing.
+- Read the not_written counts after a conversion, because some records can be left out.

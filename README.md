@@ -4,7 +4,7 @@
 
 **A machine-readable awesome list of CLI tools, risks, effects, and guardrails for AI coding agents.**
 
-![tools: 469](https://img.shields.io/badge/tools-469-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
+![tools: 470](https://img.shields.io/badge/tools-470-0969da) ![categories: 45](https://img.shields.io/badge/categories-45-8250df) ![yaml: registry](https://img.shields.io/badge/yaml-registry-2ea44f) [![GitHub Repo stars](https://img.shields.io/github/stars/Ariestar/awesome-agent-cli?style=social)](https://github.com/Ariestar/awesome-agent-cli) [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![Validate registry](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml/badge.svg)](https://github.com/Ariestar/awesome-agent-cli/actions/workflows/update-readme.yml)
 
 </div>
 
@@ -35,11 +35,11 @@ AI coding agents do not just need a list of binaries. They need operational cont
 
 | Signal | Value |
 | --- | ---: |
-| Tool cards | **469** |
+| Tool cards | **470** |
 | Category tags | **45** |
 | Language/ecosystem tags | **32** |
-| GitHub-backed tools | **387** with live star badges |
-| Risk distribution | Low: **95** · Medium: **224** · High: **150** |
+| GitHub-backed tools | **388** with live star badges |
+| Risk distribution | Low: **95** · Medium: **225** · High: **150** |
 
 ## Quick use
 
@@ -127,12 +127,12 @@ The matrix below shows category coverage and risk posture. A tool can appear in 
 | [`debug`](#debug) | 18 | 4 | 9 | 5 | control plane |
 | [`deploy`](#deploy) | 10 | 0 | 1 | 9 | control plane |
 | [`device`](#device) | 2 | 0 | 0 | 2 | control plane |
-| [`docs`](#docs) | 24 | 15 | 7 | 2 | control plane |
+| [`docs`](#docs) | 25 | 15 | 8 | 2 | control plane |
 | [`editor`](#editor) | 1 | 0 | 1 | 0 | operator surface |
 | [`environment`](#environment) | 29 | 1 | 13 | 15 | control plane |
 | [`file-viewer`](#file-viewer) | 11 | 7 | 4 | 0 | operator surface |
 | [`formatter`](#formatter) | 10 | 1 | 8 | 1 | control plane |
-| [`image`](#image) | 2 | 0 | 2 | 0 | operator surface |
+| [`image`](#image) | 3 | 0 | 3 | 0 | operator surface |
 | [`infra`](#infra) | 15 | 2 | 5 | 8 | control plane |
 | [`kubernetes`](#kubernetes) | 12 | 0 | 3 | 9 | control plane |
 | [`lint`](#lint) | 21 | 10 | 11 | 0 | operator surface |
@@ -843,6 +843,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 
 ### docs
 
+- [cadaver](https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md) — Headless CAD CLI that reads, edits, converts, and renders DWG and DXF drawings.  \
+  `cadaver` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/Archee-Studio/cadaver?style=social)](https://github.com/Archee-Studio/cadaver)
 - [code2prompt](https://github.com/mufeedvh/code2prompt#readme) — CLI tool to convert codebases into single LLM prompt files with tree structures and token counting.  \
   `code2prompt` · ![risk: low](https://img.shields.io/badge/risk-low-2ea44f) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/mufeedvh/code2prompt?style=social)](https://github.com/mufeedvh/code2prompt)
 - [docling](https://ds4sd.github.io/docling/) — IBM document parsing CLI converting PDFs, tables, and complex formats into LLM-ready markdown.  \
@@ -1008,6 +1010,8 @@ Browse by category. Multi-category tools intentionally appear in every relevant 
 
 ### image
 
+- [cadaver](https://github.com/Archee-Studio/cadaver/blob/main/docs/files.md) — Headless CAD CLI that reads, edits, converts, and renders DWG and DXF drawings.  \
+  `cadaver` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `docs` · [![GitHub Repo stars](https://img.shields.io/github/stars/Archee-Studio/cadaver?style=social)](https://github.com/Archee-Studio/cadaver)
 - [imagemagick](https://imagemagick.org/script/command-line-processing.php) — ImageMagick CLI suite for inspecting, converting, and transforming images.  \
   `magick` · ![risk: medium](https://img.shields.io/badge/risk-medium-d29922) · lang: `all` · also: `docs`
 - [tesseract](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html) — OCR engine CLI for extracting text from images and scanned documents.  \
